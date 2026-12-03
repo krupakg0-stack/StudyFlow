@@ -1,0 +1,6 @@
+{
+  "name": "StudyFlow – Smart Study Planner",
+  "description": "Organize college subjects, manage assignments, plan study sessions, track deadlines, and monitor academic progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
